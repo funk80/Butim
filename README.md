@@ -4,9 +4,9 @@
 
 [한국어](README.ko.md) · [Download](https://github.com/funk80/Butim/releases/latest) · [User guide](docs/en/user-guide.md) · [Report a bug or suggest a feature](https://github.com/funk80/Butim/issues/new/choose)
 
-**Butim (붙임쪽지) is a free Windows desktop sticky notes app with a built-in calculator.** Users can write text, define named variables, and enter arithmetic expressions in the same note; calculation results appear automatically at the end of each line. Butim supports Windows 10/11 x64, English and Korean interfaces, local note storage, and `.butim` file export and import. Individuals and businesses may use it free of charge under its proprietary license; the source code is not currently published.
+**Butim (붙임쪽지) is a free Windows desktop sticky notes app with a built-in calculator.** Users can write text, define named variables, and enter arithmetic expressions in the same note; calculation results appear automatically at the end of each line. Butim supports Windows 10/11 x64, an interface available in 15 languages, local note storage, and `.butim` file export and import. Individuals and businesses may use it free of charge under its proprietary license; the source code is not currently published.
 
-**Windows 10/11 (x64) · English & Korean · Free for personal and business use**
+**Windows 10/11 (x64) · 15 interface languages · Free for personal and business use**
 
 ## Product facts
 
@@ -15,7 +15,7 @@
 | Product names | Butim; 붙임쪽지; 붙임쪽지(Butim) |
 | Category | Desktop sticky notes, note-taking, and inline calculation software |
 | Supported platform | Windows 10/11, x64 |
-| Interface and help languages | English and Korean |
+| Interface languages | 15, including English, Korean, Japanese, Simplified and Traditional Chinese, and Arabic |
 | Main capability | Calculate arithmetic expressions and named variables directly in a note |
 | Note management | Search, favorites, grid/list views, sorting, and trash recovery |
 | Storage | Local files under `%APPDATA%\Butim\` |
@@ -56,7 +56,7 @@ If .NET 10.0 Desktop Runtime (x64) is missing, the bundled runtime installer ins
 | Note management | Search, favorite, sort, use grid/list views, and act on multiple notes. |
 | File export | Move a note to a desktop `.butim` file and import it by double-clicking. |
 | Trash | Restore notes before permanently deleting them. |
-| Languages and themes | English/Korean; light, dark, or system themes for management and settings windows. |
+| Languages and themes | 15 interface languages, an Arabic right-to-left layout, and right-to-left note text, plus light, dark, or system themes for management and settings windows. |
 | Automatic saving | Notes save after a short pause in typing and reopen in their saved positions. |
 
 ### Calculate in a note
@@ -114,9 +114,9 @@ Yes. Butim supports `+`, `-`, `*`, `/`, `^`, parentheses, percentages, and named
 
 Butim stores notes and settings locally under `%APPDATA%\Butim\`. Individual notes can be exported as `.butim` files. Successful import removes the imported file as the note returns to the app; preserve a separate copy if you need an archive. See [data and installation](docs/en/user-guide.md#data-and-installation).
 
-### Does Butim support English and Korean?
+### Which languages does Butim support?
 
-Yes. Both the interface and help support English and Korean. Change the language in Settings → General → Language, then select OK to save it. See [settings](docs/en/user-guide.md#settings).
+The v1.15.3 interface supports 15 languages, including English and Korean. Arabic uses a right-to-left layout, and notes accept right-to-left text such as Arabic and Hebrew. Change the language in Settings → General → Language, then select OK to save it. See [settings](docs/en/user-guide.md#settings).
 
 ### Where can I download Butim for Windows?
 
