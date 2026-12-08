@@ -23,7 +23,7 @@
 | 설치 파일 | [GitHub Releases](https://github.com/funk80/Butim/releases)의 `Butim_Setup.exe` |
 | 실행 환경 | .NET 10.0 Desktop Runtime (x64); 없으면 설치기가 함께 설치 |
 | 사용 조건 | 개인·기업 무료, 소스 비공개, 자체 사용권 적용. [LICENSE.txt](LICENSE.txt) 참고 |
-| 문서 기준 버전 | Butim v1.9.2. 현재 다운로드 버전은 Releases에서 확인 |
+| 최신 릴리스 | [Butim v1.15.3](https://github.com/funk80/Butim/releases/latest) |
 
 ## 어떤 용도로 사용할 수 있나요?
 
@@ -124,7 +124,7 @@
 
 ## 상세 문서
 
-설명은 **v1.9.2** 기준입니다. 다운로드할 버전은 릴리스 페이지에서 확인하세요.
+사용 설명서는 기본 기능과 v1.15.3의 언어·설치 변경사항을 안내합니다. 화면 캡처는 v1.9.2 기준입니다.
 
 - [사용 설명서](docs/ko/user-guide.md): 창 조작, 계산 규칙, 제외 패턴, 관리, 설정, 데이터, 문제 해결.
 - [데이터와 호환성](docs/ko/technical-reference.md): 설치 요구사항, 메모 파일, 업데이트 후 설정.

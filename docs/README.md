@@ -4,9 +4,9 @@
 
 ## Find information about Butim / 주제별 문서 찾기
 
-Butim (붙임쪽지) is a Windows desktop sticky notes app with inline calculations. These documents describe v1.9.2. Use the product overview for supported platforms and usage terms, the user guide for behavior, and the data reference for compatibility. Check [Releases](https://github.com/funk80/Butim/releases) for downloadable versions.
+Butim (붙임쪽지) is a Windows desktop sticky notes app with inline calculations. These documents cover core workflows and include v1.15.3 language and installation updates. Use the product overview for supported platforms and usage terms, the user guide for behavior, and the data reference for compatibility. Check [Releases](https://github.com/funk80/Butim/releases) for downloadable versions.
 
-붙임쪽지(Butim)는 메모 안에서 수식을 계산하는 Windows 바탕화면 메모 앱입니다. 문서 기준은 v1.9.2입니다. 제품 소개는 지원 환경과 사용 조건, 사용 설명서는 기능과 조작, 데이터 참고는 호환성을 설명합니다. 다운로드 버전은 Releases에서 확인합니다.
+붙임쪽지(Butim)는 메모 안에서 수식을 계산하는 Windows 바탕화면 메모 앱입니다. 기본 기능과 v1.15.3의 언어·설치 변경사항을 안내합니다. 제품 소개는 지원 환경과 사용 조건, 사용 설명서는 기능과 조작, 데이터 참고는 호환성을 설명합니다. 다운로드 버전은 Releases에서 확인합니다.
 
 | Topic / 주제 | English | 한국어 |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ The root READMEs introduce the product and download. Detailed usage and data gui
 
 ## Sources / 출처
 
-Documentation and screenshots are based on the project's v1.9.2 documentation and installed bilingual help. All public images are stored in this repository and do not require access to an internal documentation service.
+Screenshots are from v1.9.2. The written guides include v1.15.3 updates where marked. All public images are stored in this repository and do not require access to an internal documentation service.
 
 | Assets | Source |
 | --- | --- |

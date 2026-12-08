@@ -23,7 +23,7 @@
 | Installer | `Butim_Setup.exe`, available from [GitHub Releases](https://github.com/funk80/Butim/releases) |
 | Runtime | .NET 10.0 Desktop Runtime (x64); installed by setup if missing |
 | Usage terms | Free for personal and business use; proprietary, source not published; see [LICENSE.txt](LICENSE.txt) |
-| Documentation baseline | Butim v1.9.2; see Releases for the current downloadable version |
+| Latest release | [Butim v1.15.3](https://github.com/funk80/Butim/releases/latest) |
 
 ## What can you use Butim for?
 
@@ -124,7 +124,7 @@ Download `Butim_Setup.exe` from the Assets section of the [latest GitHub release
 
 ## Documentation
 
-Documentation describes **v1.9.2**. The release page identifies the downloadable version.
+The user guide covers core workflows and includes v1.15.3 language and installation updates. Screenshots are from v1.9.2.
 
 - [User guide](docs/en/user-guide.md): note controls, calculation rules, exclusions, management, settings, data, and troubleshooting.
 - [Data and compatibility](docs/en/technical-reference.md): installation requirements, note files, and settings after an update.

@@ -2,11 +2,13 @@
 
 [Overview](../../README.md) · [User guide](user-guide.md) · [한국어](../ko/technical-reference.md)
 
-This public reference describes Butim **v1.9.2** installation requirements and user-visible data behavior. Butim's source code and internal implementation are not provided in this repository.
+This public reference covers installation requirements for Butim **v1.15.3** and user-visible data behavior. Butim's source code and internal implementation are not provided in this repository.
 
 ## Installation requirements
 
 Butim supports Windows 10/11 x64 and requires .NET 10.0 Desktop Runtime (x64). `Butim_Setup.exe` includes the runtime installer and installs it if needed. Butim installs for the current user; runtime installation may require administrator approval.
+
+The v1.15.3 installer offers 15 languages for setup. Set the app interface language separately in [Settings](user-guide.md#language-and-theme).
 
 Download the installer from [GitHub Releases](https://github.com/funk80/Butim/releases/latest). GitHub's automatically generated source archives are snapshots of this documentation repository, not the Windows installer or the application source.
 

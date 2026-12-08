@@ -2,7 +2,7 @@
 
 [Overview](../../README.md) · [한국어](../ko/user-guide.md) · [Data and compatibility](technical-reference.md)
 
-Based on Butim **v1.9.2**. All screenshots on this page show the English interface.
+This guide covers core workflows and includes **v1.15.3** updates. Screenshots show the English interface in v1.9.2.
 
 Butim (붙임쪽지) is a Windows 10/11 x64 desktop sticky notes app with inline arithmetic and named variables. This guide explains how to create and organize notes, calculate in a note, exclude dates and phone numbers from calculations, export and import `.butim` files, change languages and shortcuts, and locate locally saved data. Butim is free for personal and business use under its [proprietary license](../../LICENSE.txt).
 
@@ -179,7 +179,7 @@ The screenshot is from a test instance with Start with Windows off; normal start
 
 ### Language and theme
 
-On first use, Korean Windows selects Korean; other Windows display languages select English. Choosing a language updates open windows immediately, but **OK** saves the choice and **Cancel** restores the previous language. Help follows the selected language. Restore defaults returns language selection to the Windows-based default and does not erase custom exclusion patterns.
+In **v1.15.3**, go to **Settings → General → Language** to choose from 15 interface languages, including English, Korean, Japanese, Simplified and Traditional Chinese, and Arabic. Select **OK** to save the language. Arabic displays windows and menus from right to left. Notes can contain right-to-left text such as Arabic and Hebrew.
 
 Window themes are Light, Dark, or Follow system. They apply to management and settings; individual notes keep their own colors.
 
